@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: fpds-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fpds
+      POSTGRES_PASSWORD: fpds_dev_password
+      POSTGRES_DB: fpds
+    ports:
+      - "5432:5432"
+    volumes:
+      - fpds_pg_data:/var/lib/postgresql/data
+      - ../backend/scripts/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fpds -d fpds"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  fpds_pg_data:

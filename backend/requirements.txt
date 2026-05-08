@@ -1,0 +1,37 @@
+# --- Web framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# --- Database ---
+sqlalchemy==2.0.35
+alembic==1.13.3
+psycopg[binary]==3.2.3
+pgvector==0.3.4
+
+# --- Computer vision / ML ---
+# NOTE: install torch with the matching CUDA wheel BEFORE pip install -r requirements.txt:
+#   pip install torch==2.4.1+cu121 torchvision==0.19.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+ultralytics==8.3.18
+opencv-python==4.10.0.84
+numpy==1.26.4
+pillow==10.4.0
+
+# Face detection + recognition (RetinaFace + ArcFace via buffalo_l)
+insightface==0.7.3
+onnxruntime-gpu==1.19.2
+
+# Person Re-ID (OSNet-AIN)
+torchreid==0.2.5
+gdown==5.2.0
+
+# --- Utilities ---
+python-dotenv==1.0.1
+loguru==0.7.2
+httpx==0.27.2
+
+# --- Tests ---
+pytest==8.3.3
+pytest-asyncio==0.24.0

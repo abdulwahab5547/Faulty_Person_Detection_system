@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment
+.env
+.env.local
+*.local
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Models / weights (downloaded at setup, not committed)
+backend/models/
+*.pt
+*.onnx
+*.pth
+~/.insightface/
+~/.cache/torch/
+
+# Storage (runtime artifacts)
+backend/storage/faces/*
+backend/storage/bodies/*
+backend/storage/sightings/*
+!backend/storage/faces/.gitkeep
+!backend/storage/bodies/.gitkeep
+!backend/storage/sightings/.gitkeep
+
+# DB
+*.sqlite3
+*.db
+
+# Alembic temp
+backend/alembic/versions/__pycache__/
